@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shaale-Vikas</string>
+    <string name="action_settings">Settings</string>
+    <string name="title_activity_main">Shaale-Vikas</string>
+    <string name="welcome_message">Empowering Rural Schools Through Alumni Support</string>
+    <string name="add_need">Add New Need</string>
+    <string name="admin_mode">Admin Mode</string>
+    <string name="pledge_support">Pledge Support</string>
+</resources>
