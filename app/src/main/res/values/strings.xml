@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Shaale-Vikas</string>
+    <string name="together_difference">Together, We Make a Difference 🤝</string>
+    <string name="support_school">Support your local school by fulfilling their urgent needs.</string>
+    <string name="current_needs">Current Needs 🏫</string>
+    <string name="view_all">View All</string>
+    <string name="recent_supporters">Recent Supporters 🌟</string>
+    <string name="welcome_back">Welcome Back 👋</string>
+    <string name="login_to_continue">Log in to continue your impact</string>
+    <string name="create_account">Create Account ✨</string>
+    <string name="join_hands">Join hands to support rural schools</string>
+</resources>

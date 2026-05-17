@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_primary">#6A1B9A</color>
+    <color name="purple_light">#F3E5F5</color>
+    <color name="purple_dark">#4A148C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_text">#757575</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="yellow_accent">#FFD600</color>
+    <color name="green_progress">#4CAF50</color>
+    <color name="red_error">#D32F2F</color>
+    <color name="blue_link">#1976D2</color>
+    <color name="yellow_arch">#FFD600</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+
+    <!-- Theme Aliases -->
+    <color name="colorPrimary">@color/purple_primary</color>
+    <color name="colorPrimaryDark">@color/purple_dark</color>
+    <color name="colorAccent">@color/purple_primary</color>
+</resources>
